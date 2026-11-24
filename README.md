@@ -271,3 +271,11 @@ The above program consumes 91% of the available RAM of the Arduino Leonardo. For
 | Raspberry Pi 1     |       512,000 KB |     -     | 16,000,000 KB |  700 MHz |  26  |
 | Raspberry Pi 4     |     4,000,000 KB |     -     | 64,000,000 KB | 1500 MHz |  40  |
 | Nvidia Jetson Nano |     4,000,000 KB | 473 GFLOP | 16,000,000 KB | 918 MHz  |  40  |
+
+## Something Tai changes and bonus
+  Kết nối các chân của mạch tay cầm ps2(loại ban đầu được cấp) để có thể điều khiển:
+  - DAT_A0
+  - CMD_A1
+  - CS_A2
+  - CLK_A3
+### Đã code và điều khiển được tuy nhiên vẫn chưa hoàn thiện cho các phần khác
