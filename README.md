@@ -4,6 +4,16 @@
 ![GitHub Release](https://img.shields.io/github/v/release/marie-curie-stem/T300)
 [![pages-build-deployment](https://github.com/marie-curie-stem/T300/actions/workflows/pages/pages-build-deployment/badge.svg)](https://github.com/marie-curie-stem/T300/actions/workflows/pages/pages-build-deployment)
 
+Vào tháng 9 năm 2026, chúng tôi bắt đầu sử dụng repository này để ghi lại quá trình phát triển lập trình tại Trường Marie Curie. Hiện tại, phần khung gầm di chuyển của robot đã được chuyển sang dạng bánh xích (tank drive), và Tai đã lập trình thành công để bộ điều khiển PS2 hoạt động:
+
+![new robot](docs/2026-robot.jpg)
+
+<img src="docs/display1.jpg" width="49%"> <img src="docs/display2.jpg" width="49%">
+
+<img src="docs/display3.jpg" width="49%"> <img src="docs/display4.jpg" width="49%">
+
+## Historic content from December 2019
+
 This is the third iteration of our robots at AISVN as described in [the history](#history) further down. It used the Arduino Leonardo and incorporates:
 
 <img src="docs/T300-20191119.jpg" width="40%" align="right">
@@ -273,9 +283,12 @@ The above program consumes 91% of the available RAM of the Arduino Leonardo. For
 | Nvidia Jetson Nano |     4,000,000 KB | 473 GFLOP | 16,000,000 KB | 918 MHz  |  40  |
 
 ## Something Tai changes and bonus
-  Kết nối các chân của mạch tay cầm ps2(loại ban đầu được cấp) để có thể điều khiển:
+
+Kết nối các chân của mạch tay cầm ps2(loại ban đầu được cấp) để có thể điều khiển:
+
   - DAT_A0
   - CMD_A1
   - CS_A2
   - CLK_A3
+
 ### Đã code và điều khiển được tuy nhiên vẫn chưa hoàn thiện cho các phần khác
