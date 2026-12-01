@@ -291,4 +291,13 @@ Kết nối các chân của mạch tay cầm ps2(loại ban đầu được c�
   - CS_A2
   - CLK_A3
 
-### Đã code và điều khiển được tuy nhiên vẫn chưa hoàn thiện cho các phần khác
+### How to control this car
+ - Square: giảm tốc độ
+ - Circle: tăng tốc độ
+ - Mũi tên lên: đi lùi
+ - Mũi tên xuống: đi tiến
+ - Mũi tên phải: rẽ trái
+ - Mũi tên trái: rẽ phải
+ - Cần gạt trái: gạt lên(lùi), gạt xuống(tiến)
+ - Cần gạt phải: gạt phải(trái), gạt trái(phải)
+ - Có thể kết hợp hai cần gạt để cùng chạy và rẽ.
